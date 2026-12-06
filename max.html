@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hacked By Maxlockv</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #000;
+      color: #ff0000;
+      font-family: 'Share Tech Mono', monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #ff0000;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      color: #ff0000;
+      font-size: 30px;
+      margin-bottom: 25px;
+      text-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
+    }
+
+    .message {
+      color: #ff0000;
+      font-size: 15px;
+      line-height: 1.8;
+      text-align: left;
+      white-space: pre-line;
+      min-height: 300px;
+
+      background: rgba(40, 0, 0, 0.45);
+      border-left: 4px solid #ff0000;
+      padding: 35px;
+
+      box-shadow: 0 0 10px rgba(255, 0, 0, 0.08);
+
+      text-shadow: 0 0 5px rgba(255, 0, 0, 0.25);
+    }
+
+    .cursor {
+      color: #ff0000;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    .countdown {
+      margin-top: 35px;
+      color: #ff0000;
+      font-size: 18px;
+    }
+
+    .bar {
+      width: 100%;
+      height: 5px;
+      background: #222;
+      margin-top: 12px;
+      overflow: hidden;
+    }
+
+    .progress {
+      width: 0%;
+      height: 100%;
+      background: #ff0000;
+      box-shadow: 0 0 10px red;
+      transition: width 1s linear;
+    }
+
+    .thanks {
+      margin-top: 30px;
+      color: #ff0000;
+      font-size: 12px;
+    }
+
+    .telegram {
+      display: block;
+      width: 500px;
+      max-width: 400px;
+      margin: 30px auto 0;
+      padding: 18px 20px;
+      box-shadow: 3px 3px 3px red;
+
+      background: transparent;
+      color: #fff;
+
+      border: 2px solid #ff0000;
+
+      box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.6),
+        inset 0 0 8px rgba(255, 0, 0, 0.08);
+
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 18px;
+      text-align: center;
+      text-decoration: none;
+
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .telegram:hover {
+      color: #ff0000;
+
+      box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.8),
+        inset 0 0 15px rgba(255, 0, 0, 0.15);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <img
+    class="logo"
+    src="https://e.top4top.io/p_3980nh9j01.jpg"
+    alt="Maxlockv">
+
+  <h1>HACKED BY MAXLOCKV</h1>
+
+  <div class="message">
+    <span id="typingText"></span><span class="cursor">▋</span>
+  </div>
+
+  <a href="https://t.me/maxlockv" class="telegram" target="_blank">
+    CONTACT THE TEAM
+  </a>
+
+  <div class="countdown">
+    <span id="count">10</span>
+  </div>
+
+  <div class="bar">
+    <div class="progress" id="progress"></div>
+  </div>
+
+  <div class="thanks">
+    MAXLOCKV # CYBER COMMUNITY
+  </div>
+
+</div>
+
+<script>
+const text = `WELCOME TO THE DIGITAL SIDE...
+
+Kami bergerak di balik layar,
+di antara terminal, signal, dan encrypted data.
+Setiap koneksi meninggalkan trace,
+setiap sistem menyimpan ceritanya sendiri.
+
+FROM CODE TO TEGAL CYBER TEAM,
+kami bukan sekadar nama di dalam network.
+Kami adalah bagian dari mereka
+yang terus belajar membaca setiap layer
+dari dunia digital yang terus berkembang.
+
+NO FACE.
+NO IDENTITY.
+JUST A DIGITAL TRACE.
+
+Ketika sebuah signal menghilang,
+bukan berarti semuanya telah berakhir.
+Mungkin hanya berpindah jalur,
+meninggalkan jejak baru di dalam system.
+
+ROOT ACCESS IS NOT THE END.
+IT'S ONLY THE BEGINNING.
+
+Salam untuk seluruh Cyber Community.
+Keep learning.
+Keep coding.
+Keep exploring the unknown.
+
+- SPECIAL THANKS TO -
+
+MAXLOCKV # CYBER COMMUNITY
+ALL CONTRIBUTORS # ALL FRIENDS # TEGAL CYBER # TEGAL ANONYMOUS`;
+
+let index = 0;
+const typingText = document.getElementById("typingText");
+
+function typeWriter() {
+  if (index < text.length) {
+    typingText.textContent += text.charAt(index);
+    index++;
+
+    setTimeout(typeWriter, 10);
+  }
+}
+
+typeWriter();
+
+
+// Countdown
+let count = 30;
+const countElement = document.getElementById("count");
+const progress = document.getElementById("progress");
+
+const timer = setInterval(() => {
+  count--;
+
+  countElement.textContent = count;
+  progress.style.width = ((30 - count) * 30) + "%";
+
+  if (count <= 0) {
+    clearInterval(timer);
+  }
+}, 1000);
+
+</script>
+
+</body>
+</html>
